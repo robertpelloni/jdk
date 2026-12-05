@@ -30,3 +30,9 @@ test/benchmarks/**/target
 /src/hotspot/cmake-build-debug/
 /src/hotspot/.cache/
 /src/hotspot/.idea/
+
+# CMake build output (never track)
+build/
+**/build/
+CMakeCache.txt
+CMakeFiles/
